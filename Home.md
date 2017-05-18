@@ -5,4 +5,5 @@
 # Contributors <br>
 Graham Burkholder <br>
 Kynan Justis <br>
-Ian Fleming
+Ian Fleming <br>
+Nathan Stahl
